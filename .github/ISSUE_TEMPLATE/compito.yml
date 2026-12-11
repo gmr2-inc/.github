@@ -1,0 +1,28 @@
+# Moduli comuni delle issue (fabbrica#1282). Sorgente in fabbrica: progetto/compiti/moduli/.
+name: Compito
+description: Un lavoro tecnico che non è un guasto né una richiesta nuova
+title: "Compito: "
+labels: []
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa fare
+      description: Il lavoro, con i file o le parti coinvolte.
+    validations:
+      required: true
+  - type: input
+    id: origine
+    attributes:
+      label: Da dove viene
+      description: Issue, PR, ADR o decisione che lo chiede.
+      placeholder: "gmr2-inc/fabbrica#1282"
+    validations:
+      required: true
+  - type: textarea
+    id: accettazione
+    attributes:
+      label: Prova di accettazione
+      description: Come si vede che è fatto (F88).
+    validations:
+      required: true

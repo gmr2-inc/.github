@@ -1,0 +1,33 @@
+# Moduli comuni delle issue (fabbrica#1282). Sorgente in fabbrica: progetto/compiti/moduli/.
+name: Richiesta
+description: Una cosa nuova o un cambio di comportamento
+title: "Richiesta: "
+labels: []
+body:
+  - type: textarea
+    id: perche
+    attributes:
+      label: Perché serve
+      description: Chi la chiede e quale problema risolve.
+    validations:
+      required: true
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa deve fare
+    validations:
+      required: true
+  - type: input
+    id: interruttore
+    attributes:
+      label: Interruttore PostHog
+      description: Se è visibile ai clienti, la chiave dell'interruttore (spento di default). Altrimenti «nessuno».
+    validations:
+      required: true
+  - type: textarea
+    id: accettazione
+    attributes:
+      label: Prova di accettazione
+      description: Come si vede che è fatta. Criteri misurabili; il test e, se tocca la produzione, la prova dal vivo (F88).
+    validations:
+      required: true

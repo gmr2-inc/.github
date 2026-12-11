@@ -1,0 +1,37 @@
+# Moduli comuni delle issue (fabbrica#1282). Sorgente in fabbrica: progetto/compiti/moduli/. Valgono su ogni repo senza
+# moduli suoi quando stanno in .github/ISSUE_TEMPLATE/ del repo pubblico gmr2-inc/.github (docs GitHub).
+name: Guasto
+description: Qualcosa che funzionava e non funziona più
+title: "Guasto: "
+labels: ["guasto"]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa non funziona
+      description: Cosa succede e cosa dovrebbe succedere. Una o due frasi.
+    validations:
+      required: true
+  - type: textarea
+    id: prova
+    attributes:
+      label: Come si vede il guasto
+      description: Link alla corsa, al log o alla pagina; passi per rifarlo; da quando.
+    validations:
+      required: true
+  - type: dropdown
+    id: cliente
+    attributes:
+      label: Tocca un cliente?
+      options:
+        - "No"
+        - "Sì: aggiungere l'etichetta cliente"
+    validations:
+      required: true
+  - type: textarea
+    id: accettazione
+    attributes:
+      label: Prova di accettazione
+      description: Come si vede che è corretto. Un test rosso→verde e, se tocca la produzione, la prova dal vivo (F88).
+    validations:
+      required: true
