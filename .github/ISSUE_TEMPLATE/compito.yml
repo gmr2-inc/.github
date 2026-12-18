@@ -41,32 +41,32 @@ body:
     id: wsjf_valore
     attributes:
       label: Valore per il cliente
-      description: "Quanto vale per i clienti. Scala 1-2-3-5-8-13-20 (WSJF, ADR 0064)."
-      options: ["1", "2", "3", "5", "8", "13", "20"]
+      description: "Quanto vale per i clienti. Scala 1-2-3-5-8-13 (WSJF, ADR 0064)."
+      options: ["1", "2", "3", "5", "8", "13"]
     validations:
       required: true
   - type: dropdown
     id: wsjf_urgenza
     attributes:
       label: Urgenza
-      description: "Quanto perde valore se aspetta. Scala 1-2-3-5-8-13-20."
-      options: ["1", "2", "3", "5", "8", "13", "20"]
+      description: "Quanto perde valore se aspetta. Scala 1-2-3-5-8-13."
+      options: ["1", "2", "3", "5", "8", "13"]
     validations:
       required: true
   - type: dropdown
     id: wsjf_rischio
     attributes:
       label: Rischio evitato
-      description: "Quanto rischio toglie. Scala 1-2-3-5-8-13-20."
-      options: ["1", "2", "3", "5", "8", "13", "20"]
+      description: "Quanto rischio toglie. Scala 1-2-3-5-8-13."
+      options: ["1", "2", "3", "5", "8", "13"]
     validations:
       required: true
   - type: dropdown
     id: wsjf_dimensione
     attributes:
       label: Dimensione
-      description: "Quanto lavoro serve. Scala 1-2-3-5-8-13-20 (13 o più: dividila)."
-      options: ["1", "2", "3", "5", "8", "13", "20"]
+      description: "Quanto lavoro serve. Scala 1-2-3-5-8-13 (13 o più: dividila)."
+      options: ["1", "2", "3", "5", "8", "13"]
     validations:
       required: true
   - type: input
