@@ -1,5 +1,6 @@
 # Moduli comuni delle issue (fabbrica#1282). Unica sorgente: questo repo (fabbrica#1604, 18/12).
 name: Compito
+type: Task
 description: Un lavoro tecnico che non è un guasto né una richiesta nuova
 title: "Compito: "
 labels: []

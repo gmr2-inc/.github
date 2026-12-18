@@ -1,5 +1,6 @@
 # Moduli comuni delle issue (fabbrica#1282). Unica sorgente: questo repo (fabbrica#1604, 18/12).
 name: Richiesta
+type: Feature
 description: Una cosa nuova o un cambio di comportamento
 title: "Richiesta: "
 labels: []

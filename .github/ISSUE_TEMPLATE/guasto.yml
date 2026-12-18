@@ -1,6 +1,7 @@
 # Moduli comuni delle issue (fabbrica#1282). Unica sorgente: questo repo (fabbrica#1604, 18/12). Valgono su ogni repo senza
 # moduli suoi quando stanno in .github/ISSUE_TEMPLATE/ del repo pubblico gmr2-inc/.github (docs GitHub).
 name: Guasto
+type: Bug
 description: Qualcosa che funzionava e non funziona più
 title: "Guasto: "
 labels: ["guasto"]
