@@ -1,4 +1,4 @@
-# Moduli comuni delle issue (fabbrica#1282). Sorgente in fabbrica: progetto/compiti/moduli/.
+# Moduli comuni delle issue (fabbrica#1282). Unica sorgente: questo repo (fabbrica#1604, 18/12).
 name: Compito
 description: Un lavoro tecnico che non è un guasto né una richiesta nuova
 title: "Compito: "
@@ -24,5 +24,64 @@ body:
     attributes:
       label: Prova di accettazione
       description: Come si vede che è fatto (F88).
+    validations:
+      required: true
+
+  # Scheda della card, obbligatoria (Alberto 18/12 15:55Z, passo 3 di fabbrica#1604; ADR 0064 WSJF, ADR 0099 scadenza).
+  # Il robot prossima-card legge questi titoli: «### Valore per il cliente» … «### Scadenza». Non cambiarli.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: L'app o la parte toccata.
+      options: ["Fabbrica", "DTwin", "Marketear", "Brynx", "Geoky", "Klenux", "InfluRep", "Servizi comuni"]
+    validations:
+      required: true
+  - type: dropdown
+    id: wsjf_valore
+    attributes:
+      label: Valore per il cliente
+      description: "Quanto vale per i clienti. Scala 1-2-3-5-8-13-20 (WSJF, ADR 0064)."
+      options: ["1", "2", "3", "5", "8", "13", "20"]
+    validations:
+      required: true
+  - type: dropdown
+    id: wsjf_urgenza
+    attributes:
+      label: Urgenza
+      description: "Quanto perde valore se aspetta. Scala 1-2-3-5-8-13-20."
+      options: ["1", "2", "3", "5", "8", "13", "20"]
+    validations:
+      required: true
+  - type: dropdown
+    id: wsjf_rischio
+    attributes:
+      label: Rischio evitato
+      description: "Quanto rischio toglie. Scala 1-2-3-5-8-13-20."
+      options: ["1", "2", "3", "5", "8", "13", "20"]
+    validations:
+      required: true
+  - type: dropdown
+    id: wsjf_dimensione
+    attributes:
+      label: Dimensione
+      description: "Quanto lavoro serve. Scala 1-2-3-5-8-13-20 (13 o più: dividila)."
+      options: ["1", "2", "3", "5", "8", "13", "20"]
+    validations:
+      required: true
+  - type: input
+    id: scadenza
+    attributes:
+      label: Scadenza
+      description: "Entro quando, GG/MM/AAAA (ADR 0099)."
+      placeholder: "31/12/2026"
+    validations:
+      required: true
+  - type: dropdown
+    id: responsabile
+    attributes:
+      label: Responsabile
+      description: "«l'agente» solo se non tocca soldi dei clienti, login, email ai clienti, migrazioni o .github/."
+      options: ["l'agente", "CTO", "Alberto"]
     validations:
       required: true
